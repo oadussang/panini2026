@@ -195,8 +195,9 @@ La política ya está redactada en:
 3. **Esperar 1-2 minutos** y abre:
    - `https://<tu-user>.github.io/<repo-name>/privacy-policy.html`
 
-   Por ejemplo, si tu repo se llama `panini2026` y tu usuario es `klonima`:
-   `https://klonima.github.io/panini2026/privacy-policy.html`
+   Para este proyecto (dominio custom `klonima.net` configurado en la cuenta
+   GitHub, repo `panini2026`):
+   <https://klonima.net/panini2026/privacy-policy.html>
 
 4. **Usa esa URL** en:
    - App Store Connect → App Information → Privacy Policy URL

@@ -73,4 +73,4 @@ klonima@pm.me
 
 ---
 
-*Esta política está disponible públicamente en: <https://klonima.github.io/panini2026/privacy-policy> (URL pendiente de hospedar — ver instrucciones abajo).*
+*Esta política está disponible públicamente en: <https://klonima.net/panini2026/privacy-policy.html>.*
