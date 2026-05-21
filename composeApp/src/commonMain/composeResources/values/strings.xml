@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Panini 2026</string>
+
+    <!-- Bottom navigation labels -->
+    <string name="nav_album">Álbum</string>
+    <string name="nav_duplicates">Repetidas</string>
+    <string name="nav_friends">Amigos</string>
+    <string name="nav_compare">Comparar</string>
+
+    <!-- Content descriptions -->
+    <string name="nav_album_cd">Pestaña Álbum</string>
+    <string name="nav_duplicates_cd">Pestaña Repetidas</string>
+    <string name="nav_friends_cd">Pestaña Amigos</string>
+    <string name="nav_compare_cd">Pestaña Comparar</string>
+</resources>

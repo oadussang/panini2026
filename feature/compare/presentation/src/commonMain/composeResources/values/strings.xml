@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="compare_friend_label">Amigo</string>
+    <string name="compare_pick_friend_hint">Selecciona un amigo</string>
+    <string name="compare_empty_friends_title">Agrega amigos primero</string>
+    <string name="compare_empty_friends_body">Comparte tu código en la pestaña Amigos para empezar a comparar álbumes.</string>
+    <string name="compare_pick_friend_title">Selecciona un amigo</string>
+    <string name="compare_pick_friend_body">Elige un amigo arriba para ver qué stickers te puede intercambiar.</string>
+    <string name="compare_nothing_to_trade_title">Nada para intercambiar</string>
+    <string name="compare_nothing_to_trade_body">Tu amigo no tiene repetidos de stickers que te falten.</string>
+    <string name="compare_loading_title">Cargando…</string>
+    <string name="compare_loading_body">Cruzando catálogo y repetidos.</string>
+    <string name="compare_count_format">x%1$d</string>
+</resources>

@@ -1,0 +1,54 @@
+{
+  "rules": {
+    "users": {
+      "$uid": {
+        ".read": "auth != null",
+        ".write": "auth.uid == $uid"
+      }
+    },
+    "codes": {
+      ".read": "auth != null",
+      "$code": {
+        ".write": "auth != null && (!data.exists() || data.val() == auth.uid)"
+      }
+    },
+    "album": {
+      "$uid": {
+        ".read": "auth.uid == $uid || root.child('friends').child(auth.uid).child($uid).exists()",
+        ".write": "auth.uid == $uid"
+      }
+    },
+    "duplicates": {
+      "$uid": {
+        ".read": "auth.uid == $uid || root.child('friends').child(auth.uid).child($uid).exists()",
+        ".write": "auth.uid == $uid"
+      }
+    },
+    "friends": {
+      "$uid": {
+        ".read": "auth.uid == $uid",
+        "$friendUid": {
+          ".write": "auth.uid == $uid || (auth.uid == $friendUid && (root.child('friendRequests').child(auth.uid).child($uid).exists() || root.child('friends').child(auth.uid).child($uid).exists()))"
+        }
+      }
+    },
+    "friendRequests": {
+      "$toUid": {
+        ".read": "auth.uid == $toUid",
+        "$fromUid": {
+          ".write": "auth.uid == $fromUid || auth.uid == $toUid"
+        }
+      }
+    },
+    "friendsNicknames": {
+      "$uid": {
+        ".read": "auth.uid == $uid",
+        ".write": "auth.uid == $uid"
+      }
+    },
+    "catalog": {
+      ".read": "auth != null",
+      ".write": false
+    }
+  }
+}

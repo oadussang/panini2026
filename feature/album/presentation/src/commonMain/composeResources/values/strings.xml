@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- View-mode chips (top row) -->
+    <string name="album_mode_all">Todos</string>
+    <string name="album_mode_coca_cola">Coca-Cola</string>
+    <string name="album_mode_fwc">FWC</string>
+    <string name="album_mode_alphabetic">Alfabético</string>
+
+    <!-- Filter chips -->
+    <string name="album_chip_all_confederations">Todas</string>
+    <string name="album_chip_all_groups">Todos</string>
+
+    <!-- Empty / placeholder states -->
+    <string name="album_empty_catalog">Catálogo vacío</string>
+    <string name="album_empty_no_match">Sin stickers para este filtro</string>
+    <string name="album_empty_group_not_drawn">Los grupos se asignan tras el sorteo oficial FIFA WC 2026</string>
+
+    <!-- Team header without group context: "TEAM · owned / total" -->
+    <string name="album_team_header_format">%1$s   ·   %2$d / %3$d</string>
+
+    <!-- Team header inside the All view (groups visible): "Grp X · TEAM · owned / total" -->
+    <string name="album_team_header_with_group_format">Grp %1$s   ·   %2$s   ·   %3$d / %4$d</string>
+
+    <!-- Progress footer -->
+    <string name="album_progress_owned_total_format">%1$d / %2$d</string>
+    <!--
+        Percent sign is appended in Kotlin (see ProgressFooter.kt). iOS Compose
+        Multiplatform does not honor the `%%` escape inside stringResource the
+        same way Android does, so we keep `%` out of the format string.
+    -->
+    <string name="album_progress_percentage_format">%1$d</string>
+    <string name="album_progress_filter_format">Filtro: %1$d / %2$d · %3$d</string>
+</resources>

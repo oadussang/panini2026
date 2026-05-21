@@ -1,0 +1,16 @@
+appId: dev.klonima.panini2026
+---
+- launchApp
+- assertVisible: "Album"
+
+- tapOn: "Duplicates"
+- assertVisible: "Duplicates"
+
+- tapOn: "Friends"
+- assertVisible: "Friends"
+
+- tapOn: "Compare"
+- assertVisible: "Compare"
+
+- tapOn: "Album"
+- assertVisible: "Album"

@@ -1,0 +1,56 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Local config
+local.properties
+*.iml
+.kotlin/
+
+# IDE — IntelliJ / Android Studio
+.idea/
+out/
+*.iws
+*.ipr
+*.hprof
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+*.xcworkspace/xcuserdata
+*.xcworkspace/contents.xcworkspacedata.lock
+project.xcworkspace/
+
+# CocoaPods
+Pods/
+Podfile.lock
+*.podspec
+
+# Swift Package Manager
+.swiftpm/
+Package.resolved
+
+# macOS / system noise
+.DS_Store
+*.swp
+*.bak
+
+# Kotlin native
+*.framework.dSYM
+*.kotlin_module
+
+# Firebase secrets — never commit
+google-services.json
+GoogleService-Info.plist
+
+# Android release signing — keystore + credentials must NEVER be committed.
+# `release.keystore.properties.example` is the template that IS tracked.
+composeApp/release.keystore
+composeApp/release.keystore.properties
+!composeApp/release.keystore.properties.example
+
+# Maestro screenshots / artifacts
+.maestro/

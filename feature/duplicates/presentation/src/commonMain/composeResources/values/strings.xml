@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="duplicates_empty">Sin repetidas aún</string>
+    <string name="duplicates_increment_cd">Aumentar cantidad</string>
+    <string name="duplicates_decrement_cd">Disminuir cantidad</string>
+</resources>

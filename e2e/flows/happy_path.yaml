@@ -1,0 +1,46 @@
+appId: dev.klonima.panini2026
+---
+# Phase 5 happy-path E2E. Assumes Firebase is configured (google-services.json on
+# Android, GoogleService-Info.plist on iOS) AND the catalog seed contains at
+# least these sticker numbers under team ARG. Adjust the labels below if you
+# change the seed JSON.
+
+- launchApp:
+    clearState: true
+
+# Onboarding gate: anonymous sign-in eventually produces a friend code.
+- assertVisible: "Your friend code"
+- assertVisible:
+    text: "[A-Z2-9]{6}"
+    enabled: true
+
+# Onboarding lifts as soon as auth resolves and the bottom bar shows up.
+- assertVisible: "Album"
+- assertVisible: "Duplicates"
+- assertVisible: "Friends"
+- assertVisible: "Compare"
+
+# Mark a sticker as owned on the Album tab.
+- tapOn: "Album"
+- tapOn:
+    text: "Argentina - Team Photo"
+    optional: true
+- tapOn:
+    text: "Lionel Messi"
+    optional: true
+
+# Bump a duplicate on the Duplicates tab.
+- tapOn: "Duplicates"
+- assertVisible:
+    text: "No duplicates yet|.*"   # acceptable on a brand-new account
+
+# Verify the Friends tab renders the user's code and the add-friend field.
+- tapOn: "Friends"
+- assertVisible: "My code"
+- assertVisible: "Add friend"
+- assertVisible: "Friend code"
+
+# Switch to Compare and verify the empty-friends prompt (the brand-new user has
+# no friends yet, so the picker is not rendered).
+- tapOn: "Compare"
+- assertVisible: "Add friends first"

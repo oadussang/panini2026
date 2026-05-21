@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- My code section -->
+    <string name="friends_my_code_title">Mi código</string>
+
+    <!-- Add friend section -->
+    <string name="friends_add_title">Agregar amigo</string>
+    <string name="friends_add_code_label">Código de amigo</string>
+    <string name="friends_add_send">Enviar</string>
+    <string name="friends_add_sending">Enviando…</string>
+
+    <!-- Pending requests -->
+    <string name="friends_pending_title">Solicitudes pendientes</string>
+    <string name="friends_pending_empty">Sin solicitudes pendientes</string>
+    <string name="friends_pending_accept">Aceptar</string>
+    <string name="friends_pending_decline">Rechazar</string>
+
+    <!-- My friends list -->
+    <string name="friends_list_title">Mis amigos</string>
+    <string name="friends_list_empty">Aún no tienes amigos</string>
+    <string name="friends_action_edit">Editar</string>
+    <string name="friends_action_remove">Eliminar</string>
+    <!--
+        Percent sign appended in Kotlin (see FriendsScreen.kt). iOS Compose MP
+        does not process the `%%` escape inside stringResource.
+    -->
+    <string name="friends_percentage_format">%1$d</string>
+    <string name="friends_owned_total_format">%1$d/%2$d</string>
+
+    <!-- Nickname dialog -->
+    <string name="friends_nickname_dialog_title">Apodo de este amigo</string>
+    <string name="friends_nickname_dialog_body">Cómo quieres ver a este amigo en tu lista y en Comparar. Deja vacío para usar su código.</string>
+    <string name="friends_nickname_label">Apodo</string>
+    <string name="friends_nickname_save">Guardar</string>
+    <string name="friends_nickname_cancel">Cancelar</string>
+    <string name="friends_placeholder_dash">—</string>
+</resources>
